@@ -1,13 +1,13 @@
 cask "eim-gui" do
-  version "0.23.0"
+  version "0.23.2"
 
   on_intel do
-    url "https://github.com/espressif/idf-im-ui/releases/download/v0.23.0/eim-gui-macos-x64.dmg"
-    sha256 "402a01cfb9894a24cdd2ef7e67909221a9531dc752e8c98835aa935d9fdf9848"
+    url "https://github.com/espressif/idf-im-ui/releases/download/v0.23.2/eim-gui-macos-x64.dmg"
+    sha256 "716ec6f05233a5578bebdc96ea8bbf3fa21d8e8486df3084b91d6b4f9c70d1eb"
   end
   on_arm do
-    url "https://github.com/espressif/idf-im-ui/releases/download/v0.23.0/eim-gui-macos-aarch64.dmg"
-    sha256 "5b856639fd908ad859e73680ffbff9628ed4564060cbb3b32fc2e825ee87e09d"
+    url "https://github.com/espressif/idf-im-ui/releases/download/v0.23.2/eim-gui-macos-aarch64.dmg"
+    sha256 "2677e47a1ff19a58e082cad155e3489f093a07c4e101c44f0c4aa16db83177b4"
   end
 
   name "ESP-IDF Installation Manager"
