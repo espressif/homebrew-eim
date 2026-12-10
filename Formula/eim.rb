@@ -4,28 +4,28 @@
 class Eim < Formula
   desc "ESP-IDF Installation Manager - CLI tool for setting up ESP-IDF development environment"
   homepage "https://github.com/espressif/idf-im-ui"
-  version "0.23.3"
+  version "0.23.4"
   license "MIT"
 
   on_macos do
     on_intel do
-      url "https://github.com/espressif/idf-im-ui/releases/download/v0.23.3/eim-cli-macos-x64.zip"
-      sha256 "114d55f2352032a13ec8f89e3e7ae18570433da0a9ec1f0460217a46d9fc824b"
+      url "https://github.com/espressif/idf-im-ui/releases/download/v0.23.4/eim-cli-macos-x64.zip"
+      sha256 "b81dd2c83782fd7c2ae7a8381e681f000c0bdc779d81f1e0a6c97825957f136c"
     end
     on_arm do
-      url "https://github.com/espressif/idf-im-ui/releases/download/v0.23.3/eim-cli-macos-aarch64.zip"
-      sha256 "9a2bcdb83d721bd0bb00e0b0bf9944745c2306b401353bb6dbe9facb507cb60f"
+      url "https://github.com/espressif/idf-im-ui/releases/download/v0.23.4/eim-cli-macos-aarch64.zip"
+      sha256 "67ba0397911d593f6dcd84b8fe53127be9d2efc2c7e924edc0713291aef8c364"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/espressif/idf-im-ui/releases/download/v0.23.3/eim-cli-linux-x64.zip"
-      sha256 "2eef9bc9f35bff67d38938a548430bc6f129f954bb057d968d6bf6ccf1eeca34"
+      url "https://github.com/espressif/idf-im-ui/releases/download/v0.23.4/eim-cli-linux-x64.zip"
+      sha256 "11a6ade5ef9e2f4635389175942ade0541404a6da146979a6540303f4d2c0467"
     end
     on_arm do
-      url "https://github.com/espressif/idf-im-ui/releases/download/v0.23.3/eim-cli-linux-aarch64.zip"
-      sha256 "405914c00087b55f02e6fbff31a1f85289447a09b9a52649bb80bd671324272c"
+      url "https://github.com/espressif/idf-im-ui/releases/download/v0.23.4/eim-cli-linux-aarch64.zip"
+      sha256 "805feb15de291a9db6dc184f985e99d397fafc0cc237b07db837b3d59688168c"
     end
     # Homebrew on Linux (Linuxbrew) doesn't support ARMv7 at all, so ARMv7 is not considered here
   end
